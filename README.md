@@ -176,8 +176,6 @@ python main.py
 
 - Om Kumar Singh
 - Hiral Rikhye
-- Aditi Gautam
-- Varnit Singh
 
 ---
 
